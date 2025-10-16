@@ -6,10 +6,10 @@
 
 
 ![Laravel](https://img.shields.io/badge/Laravel-12.x-red)  
-![License](https://img.shields.io/github/license/MohammedSouliman98/Laravel Survey Vue)
+![License](https://img.shields.io/github/license/MohammedSouliman98/Laravel-Survey-Vue)
 <p align="center">
-    <img src="public/screenshots/home.png" width="45%" alt="Home Page" />
-    <img src="public/screenshots/dashboard.png" width="45%" alt="dashboard" />
+    <img src="public/screenshoots/home.png" width="45%" alt="Home Page" />
+    <img src="public/screenshoots/dashboard.png" width="45%" alt="dashboard" />
 </p>
 ## 📋 الوصف
 مشروع موقع ل انشاء استبيانات  survey باستخدام Laravel و tialwind و vue . يتيح إدارة الاستطلاعات و التعديل عليها  و انشاء وابط خارجيه للاستطلاعات .
@@ -24,14 +24,14 @@
 ## screenShots
 
  <p>
-      <img src="public/screenshots/home.png" width="30%" alt="Home Page" />
-  <img src="public/screenshots/addquestions.png" width="30%" alt="add questions" />
-  <img src="public/screenshots/createsruvey.png" width="30%" alt="create sruvey" />
-   <img src="public/screenshots/editpage.png" width="30%" alt="edit page" />
-   <img src="public/screenshots/externallink.png" width="30%" alt="external link" />
-   <img src="public/screenshots/login.png" width="30%" alt="login" />
-  <img src="public/screenshots/dashboard.png" width="30%" alt="Dashboard" />
- <img src="public/screenshots/register.png" width="30%" alt="register" />
+      <img src="public/screenshoots/home.png" width="30%" alt="Home Page" />
+  <img src="public/screenshoots/addquestions.png" width="30%" alt="add questions" />
+  <img src="public/screenshoots/createsruvey.png" width="30%" alt="create sruvey" />
+   <img src="public/screenshoots/editpage.png" width="30%" alt="edit page" />
+   <img src="public/screenshoots/externallink.png" width="30%" alt="external link" />
+   <img src="public/screenshoots/login.png" width="30%" alt="login" />
+  <img src="public/screenshoots/dashboard.png" width="30%" alt="Dashboard" />
+ <img src="public/screenshoots/register.png" width="30%" alt="register" />
  </p>
 
 
@@ -55,6 +55,9 @@ php artisan key:generate
 
 npm install
 npm run build
+
+npm i -S axios@next
+
 
 php artisan migrate
 
